@@ -10,6 +10,8 @@ html * {
 
 body {
   overflow: overlay;
+  /* Reveal the page once these styles are applied (hidden by an inline style in index.html to avoid a flash of unstyled HTML). */
+  visibility: visible;
 }
 
 img {
